@@ -4,3 +4,5 @@ Portfólio online de Lúcio Correia Mbomba: Engenharia de Sistemas Eléctricos e
 
 - `index.html` — página do portfólio (ficheiro único)
 - `qrcode-portfolio.png` — QR code que abre o portfólio online
+
+Ligação online: https://luciocorreia.github.io/Lucio-Correia-Mbomba-/
