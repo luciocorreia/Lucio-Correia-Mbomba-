@@ -1,5 +1,5 @@
 <title>Portfólio Lúcio Correia Mbomba</title>
-<meta name="claude:search" content="Portfólio pessoal de Lúcio Correia Mbomba, engenheiro de electrónica e telecomunicações em Angola. Mostra projectos de robótica, Arduino e Raspberry Pi, estágio de campo em redes móveis, experiência em ensino e vendas. Layout em estilo de folha de especificações (datasheet), em português. Também conhecido como site pessoal ou currículo online.">
+<meta name="claude:search" content="Portfólio pessoal de Lúcio Correia Mbomba, engenheiro eletrónico e de telecomunicações em Luanda, Angola. Mostra projetos de robótica, Arduino, ESP32 e Raspberry Pi, experiência em telecomunicações, vendas e ensino, formação e contactos. Layout em estilo de folha de especificações (datasheet), em português. Também conhecido como site pessoal ou currículo online.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap">
 <style>
@@ -25,7 +25,7 @@ body{background:var(--bg);color:var(--fg);font-family:var(--font-body);font-size
 h1,h2,h3{font-family:var(--font-display);text-wrap:balance;margin:0;line-height:1.15}
 header{display:flex;flex-direction:column;gap:20px;padding-bottom:32px;border-bottom:2px solid var(--fg)}
 h1{font-size:clamp(2.3rem,8vw,4rem);font-weight:700;letter-spacing:-.02em}
-.role{font-size:1.15rem;max-width:58ch;margin:0}
+.role{font-size:1.15rem;max-width:60ch;margin:0}
 .meta{display:flex;flex-wrap:wrap;gap:8px}
 .chip{font-family:var(--font-mono);font-size:12px;border:1px solid var(--line);background:var(--surface);padding:4px 10px;border-radius:3px}
 .chip.on{border-color:var(--accent);color:var(--accent)}
@@ -51,15 +51,16 @@ td.v{font-family:var(--font-mono);font-weight:500;color:var(--accent);white-spac
 .job{display:grid;gap:2px}
 .job h3{font-size:1.1rem;font-weight:600}
 .job p{margin:0;color:var(--muted);max-width:65ch}
+.job .mono{color:var(--signal)}
 .skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
 .skills h3{font-size:.8rem;font-family:var(--font-mono);font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
 .skills ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
 .skills li{font-size:.9rem;border:1px solid var(--line);padding:3px 9px;border-radius:3px;background:var(--surface)}
 .contact{display:grid;gap:10px}
 .contact div{display:flex;flex-wrap:wrap;gap:4px 16px;align-items:baseline}
-.contact .mono{min-width:90px}
-.contact span.num{font-family:var(--font-mono);font-size:1.05rem;user-select:all}
-a{color:var(--accent);text-underline-offset:3px}
+.contact .mono{min-width:100px}
+.contact span.num{font-family:var(--font-mono);font-size:1rem;user-select:all;overflow-wrap:anywhere}
+a{color:var(--accent);text-underline-offset:3px;overflow-wrap:anywhere}
 a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;padding-top:20px;border-top:1px solid var(--line)}
 @media (max-width:680px){section{grid-template-columns:minmax(0,1fr);gap:4px}section>.mono{padding-top:0}.wrap{gap:44px}}
@@ -69,13 +70,13 @@ footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;paddin
   <header>
     <span class="mono">Folha de especificações · Rev. 2026</span>
     <h1>Lúcio Correia Mbomba</h1>
-    <p class="role">Engenharia de Sistemas Eléctricos e Telecomunicações, ramo Electrónica e Telecomunicações. Instalo redes móveis em campo, construo sistemas de hardware e ensino robótica, da simulação em Proteus ao protótipo na bancada.</p>
+    <p class="role">Engenheiro eletrónico e de telecomunicações, licenciado pelo ISPPU. Três anos em eletrónica e projetos tecnológicos, dois em telecomunicações e infraestruturas de rede, e experiência comercial na venda de materiais eletrónicos.</p>
     <div class="meta">
-      <span class="chip">Angola</span>
-      <span class="chip">ISPPU</span>
-      <span class="chip on">Telecomunicações em campo</span>
-      <span class="chip on">Robótica e automação</span>
-      <span class="chip on">Sistemas embebidos</span>
+      <span class="chip">Cacuaco, Luanda, Angola</span>
+      <span class="chip on">Eletrónica e sistemas embarcados</span>
+      <span class="chip on">Telecomunicações</span>
+      <span class="chip on">Robótica e IoT</span>
+      <span class="chip on">Desenvolvimento web</span>
     </div>
   </header>
 
@@ -84,7 +85,7 @@ footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;paddin
     <div class="body">
       <div class="feature">
         <span class="mono">Trabalho de fim de curso</span>
-        <h3>Sistema de controlo de braço robótico de 6 graus de liberdade</h3>
+        <h3>Braço robótico 6DOF operado por gestos para operações industriais</h3>
         <p style="margin:0;max-width:65ch">Controlo por gestos e cinemática inversa, aplicado à Fábrica de Colchão de Negage. O braço substitui o posicionamento manual por movimentos repetíveis e medidos.</p>
         <div class="tbl">
           <table>
@@ -109,26 +110,29 @@ footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;paddin
     <div class="body">
       <h2>Onde trabalhei</h2>
       <div class="jobs">
-        <div class="job"><h3>Estágio profissional de campo em redes móveis</h3><p>Trabalho directo com empresas do sector, em equipamentos Ericsson, Nokia e Huawei. Participei na instalação de RRU e antenas 3G/4G, instalei cabos de energia e fiz a troca de um gabinete num site 5G.</p></div>
         <div class="job"><h3>Formador de robótica e programação</h3><p>Bilingual International School. Alunos dos 5 aos 12 anos, 3 dias por semana, com Scratch e aulas em inglês.</p></div>
-        <div class="job"><h3>Técnico de Electrónica e Telecomunicações</h3><p>Luzimuatel, 2 anos, em distribuição de serviços de Internet.</p></div>
-        <div class="job"><h3>Electrónica e venda de material electrónico</h3><p>LCMtec, 3 anos, incluindo o projecto Luva Inteligente e experiência comercial na venda de materiais electrónicos.</p></div>
-        <div class="job"><h3>Formador de mixagem e masterização de som</h3><p>Desde 2020.</p></div>
+        <div class="job"><span class="mono">2 anos</span><h3>Técnico de Eletrónica e Telecomunicações · Luzimuatel, Uíge</h3><p>Empresa de fornecimento de serviços de Internet. Montagem e configuração de antenas, configuração de routers e equipamentos de rede, planeamento de infraestruturas de Internet, instalação e configuração de sites, diagnóstico de avarias e apoio à manutenção.</p></div>
+        <div class="job"><span class="mono">3 anos</span><h3>Desenvolvimento de projetos tecnológicos · LCMtec</h3><p>Prototipagem de soluções eletrónicas, robóticas e sistemas embarcados com Arduino, ESP32 e Raspberry Pi. Integração de sensores, atuadores e módulos de comunicação, com testes de hardware e software em robótica, automação e IoT.</p></div>
+        <div class="job"><span class="mono">Até 3 anos</span><h3>Vendedor de materiais eletrónicos</h3><p>Venda presencial e online de componentes e acessórios, atendimento ao cliente, aconselhamento técnico, apoio à importação e controlo de stock.</p></div>
+        <div class="job"><span class="mono">2025</span><h3>Estágio técnico · ISPPU</h3><p>Apoio à manutenção de equipamentos e infraestrutura tecnológica, configuração e suporte de redes, resolução de problemas de hardware e software.</p></div>
+        <div class="job"><span class="mono">2020 – atualidade</span><h3>Formador de mixagem e masterização de som</h3><p>Formação prática em mixagem e masterização.</p></div>
+        <div class="job"><span class="mono">2018 – 2022</span><h3>Produtor musical · Gravadora LCM Record, Uíge</h3><p>Produção musical, gravação, mixagem e masterização de som.</p></div>
+        <div class="job"><span class="mono">Atividade independente</span><h3>Técnico de hardware e software · Uíge</h3><p>Diagnóstico, manutenção e reparação de computadores e equipamentos eletrónicos, e instalação de software.</p></div>
       </div>
     </div>
   </section>
 
   <section>
-    <span class="mono">Projectos</span>
+    <span class="mono">Projetos</span>
     <div class="body">
       <h2>Outras construções</h2>
       <div class="projects">
-        <div class="proj"><span class="mono">LCMtec · 2025</span><h3>Luva Inteligente</h3><p>Identifica objectos por áudio, para apoiar pessoas com deficiência visual. Arduino Uno, leitor RFID RC522, DFPlayer Mini, altifalante e cartão microSD.</p></div>
-        <div class="proj"><span class="mono">Segurança</span><h3>Sistema anti-furto com biometria</h3><p>Arduino com sensor de impressão digital AS608, sensor PIR, ecrã LCD e buzzer. Resolvi o excesso de RAM com a macro F().</p></div>
-        <div class="proj"><span class="mono">Medição</span><h3>Detector de metais por indução de pulso</h3><p>Montado com NE555, TL072 e IRFZ44N, adaptado aos componentes disponíveis em Uíge.</p></div>
-        <div class="proj"><span class="mono">Instalação interactiva</span><h3>PREMIO</h3><p>Raspberry Pi 4 com máquina de estados, sensores IR, servos, relés e vídeo via cvlc em Wayland.</p></div>
-        <div class="proj"><span class="mono">Robótica</span><h3>Robô seguidor de linha</h3><p>Projecto de robótica móvel autónoma.</p></div>
-        <div class="proj"><span class="mono">Simulação</span><h3>Amplificador de áudio de 30 W</h3><p>Apoio a um trabalho de fim de curso: simulação em Proteus ISIS de amplificador de potência, pré-amplificador com controlo de tons e fonte regulada de +40 V.</p></div>
+        <div class="proj"><span class="mono">2025</span><h3>Luva Inteligente com RFID e áudio</h3><p>Dispositivo de acessibilidade para pessoas com deficiência visual. Anuncia por áudio o nome do objeto identificado. Arduino Uno, leitor RFID RC522, DFPlayer Mini, altifalante e cartão microSD.</p></div>
+        <div class="proj"><span class="mono">Robótica</span><h3>Robô seguidor de linha</h3><p>Robô móvel autónomo que segue um percurso marcado no chão, com sensores de deteção da linha e controlo de motores por microcontrolador.</p></div>
+        <div class="proj"><span class="mono">Automação e IoT</span><h3>Irrigação inteligente com LoRa e protótipos com ESP32</h3><p>Sistema de irrigação com comunicação LoRa e protótipos de monitorização e controlo baseados em ESP32.</p></div>
+        <div class="proj"><span class="mono">EXPO-ISPPU 2023</span><h3>Sistema de Rastreamento de Objetos e plataforma Multiverso</h3><p>Apresentados na EXPO-ISPPU 2023, com uma plataforma online para estudos a distância. Projeto anterior (2020): Plataforma Online para Estudos a Distância em Angola.</p></div>
+        <div class="proj"><span class="mono">Segurança</span><h3>Sistema anti-furto com biometria</h3><p>Arduino com sensor de impressão digital AS608, sensor PIR, ecrã LCD e buzzer.</p></div>
+        <div class="proj"><span class="mono">Medição</span><h3>Detetor de metais por indução de pulso</h3><p>Montado com NE555, TL072 e IRFZ44N, adaptado aos componentes disponíveis em Uíge.</p></div>
       </div>
     </div>
   </section>
@@ -138,10 +142,12 @@ footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;paddin
     <div class="body">
       <h2>Ferramentas e áreas</h2>
       <div class="skills">
-        <div><h3>Hardware</h3><ul><li>Arduino</li><li>Raspberry Pi</li><li>ESP32</li><li>PCA9685</li><li>HC-05</li><li>Servomotores</li></ul></div>
-        <div><h3>Simulação e bancada</h3><ul><li>Proteus ISIS</li><li>Multisim</li><li>CircuitDesign</li><li>Multímetro</li></ul></div>
-        <div><h3>Telecomunicações</h3><ul><li>RRU e antenas 3G/4G</li><li>Sites 5G</li><li>Ericsson</li><li>Nokia</li><li>Huawei</li></ul></div>
-        <div><h3>Outras áreas</h3><ul><li>Cinemática inversa</li><li>Ensino de robótica</li><li>Word, Excel e PowerPoint</li><li>Marketing digital</li><li>Vendas online</li><li>Importação</li></ul></div>
+        <div><h3>Eletrónica e embarcados</h3><ul><li>Arduino</li><li>ESP32</li><li>Raspberry Pi</li><li>Sensores e atuadores</li><li>Servomotores</li><li>RFID</li><li>Multímetro</li></ul></div>
+        <div><h3>Simuladores</h3><ul><li>Proteus</li><li>Multisim</li><li>CircuitDesign</li></ul></div>
+        <div><h3>Telecomunicações</h3><ul><li>Antenas parabólicas</li><li>Multiplexagem de canais</li><li>Routers</li><li>Equipamentos de rede</li></ul></div>
+        <div><h3>Web e programação</h3><ul><li>PHP</li><li>JavaScript</li><li>MySQL</li><li>HTML5</li><li>CSS3</li><li>C/C++</li><li>Python</li><li>REST API</li></ul></div>
+        <div><h3>Informática e multimédia</h3><ul><li>Manutenção de computadores</li><li>Edição de vídeo</li><li>Produção musical</li><li>Mixagem e masterização</li><li>Desenho gráfico</li></ul></div>
+        <div><h3>Vendas e atendimento</h3><ul><li>Aconselhamento técnico</li><li>Marketing digital</li><li>Vendas online</li><li>Importação</li></ul></div>
       </div>
     </div>
   </section>
@@ -151,9 +157,27 @@ footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;paddin
     <div class="body">
       <h2>Estudos</h2>
       <div class="jobs">
-        <div class="job"><h3>Engenharia de Sistemas Eléctricos e Telecomunicações</h3><p>Instituto Superior Politécnico Privado do Uíge (ISPPU), ramo Electrónica e Telecomunicações.</p></div>
-        <div class="job"><h3>Hacker e Cibersegurança</h3><p>Em curso. Tópicos recentes: OWASP Top 10, falhas de upload de ficheiros, SQL injection e CSRF.</p></div>
+        <div class="job"><span class="mono">2020 – 2025</span><h3>Licenciatura em Engenharia de Sistemas Elétricos e Telecomunicações</h3><p>Instituto Superior Politécnico Privado do Uíge (ISPPU).</p></div>
+        <div class="job"><span class="mono">Em curso</span><h3>Hacker e Cibersegurança</h3><p>Tópicos recentes: OWASP Top 10, falhas de upload de ficheiros, SQL injection e CSRF.</p></div>
+        <div class="job"><span class="mono">2023 – 2024</span><h3>Desenvolvimento Web Fullstack</h3><p>APDEV Treinamentos, Cursos Intensivos de T.I.</p></div>
+        <div class="job"><span class="mono">2024</span><h3>API and REST API Fundamentals</h3><p>APDEV Treinamentos, Cursos Intensivos de T.I.</p></div>
+        <div class="job"><span class="mono">2024</span><h3>Marketing Digital, Vendas Online e Importação</h3><p>Centro de Formação Técnico Profissional Visão do Futuro.</p></div>
+        <div class="job"><span class="mono">2022</span><h3>Instalação e Manutenção de Antenas Parabólicas e Multiplexagem de Canais</h3><p>ISPPU.</p></div>
+        <div class="job"><span class="mono">2017 – 2019</span><h3>Ensino Médio, Ciências Físicas e Biológicas</h3><p>Liceu Teta-Lando do Uíge.</p></div>
       </div>
+    </div>
+  </section>
+
+  <section>
+    <span class="mono">Eventos</span>
+    <div class="body">
+      <h2>Investigação e participação</h2>
+      <div class="jobs">
+        <div class="job"><span class="mono">2025</span><h3>ANGOTIC – Angola ICT Forum 2025</h3><p>"50 anos a comunicar, a modernizar e a desenvolver Angola".</p></div>
+        <div class="job"><span class="mono">2024</span><h3>1.º Fórum de Governança da Internet no Uíge</h3><p>Participação como convidado.</p></div>
+        <div class="job"><span class="mono">2021</span><h3>Investigação</h3><p>Impacto das Tecnologias no Instituto Superior Politécnico Privado do Uíge em Condições de Pandemia.</p></div>
+      </div>
+      <p style="margin-top:20px;color:var(--muted)">Idiomas: português (fluente), inglês (bom), kimbundu (bom).</p>
     </div>
   </section>
 
@@ -162,16 +186,17 @@ footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;paddin
     <div class="body">
       <h2>Fale comigo</h2>
       <div class="contact">
-        <div><span class="mono">Chamadas</span><span class="num">938 933 801</span></div>
-        <div><span class="mono">WhatsApp</span><span class="num">932 531 547</span></div>
-        <div><span class="mono">GitHub</span><a href="https://github.com/luciocorreia">luciocorreia</a></div>
+        <div><span class="mono">Telefone</span><span class="num">+244 938 933 801</span></div>
+        <div><span class="mono">WhatsApp</span><span class="num">+244 932 531 547</span></div>
+        <div><span class="mono">E-mail</span><span class="num">luciocorreia.mb@gmail.com</span></div>
+        <div><span class="mono">LinkedIn</span><a href="https://www.linkedin.com/in/lucio-correia-mbomba">linkedin.com/in/lucio-correia-mbomba</a></div>
+        <div><span class="mono">GitHub</span><a href="https://github.com/luciocorreia">github.com/luciocorreia</a></div>
       </div>
-      <p style="margin-top:16px;color:var(--muted)">Disponível para turnos, noites e fins de semana.</p>
     </div>
   </section>
 
   <footer>
     <span class="mono">Lúcio Correia Mbomba</span>
-    <span class="mono">Angola</span>
+    <span class="mono">Cacuaco, Luanda · Angola</span>
   </footer>
 </div>
