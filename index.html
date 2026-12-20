@@ -1,0 +1,177 @@
+<title>Portfólio Lúcio Correia Mbomba</title>
+<meta name="claude:search" content="Portfólio pessoal de Lúcio Correia Mbomba, engenheiro de electrónica e telecomunicações em Angola. Mostra projectos de robótica, Arduino e Raspberry Pi, estágio de campo em redes móveis, experiência em ensino e vendas. Layout em estilo de folha de especificações (datasheet), em português. Também conhecido como site pessoal ou currículo online.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap">
+<style>
+/* Layout: folha de especificações (datasheet). Coluna única, secções com etiqueta lateral em mono, tabela de características para os resultados do TFC. */
+:root{
+  --bg:#edf0f2; --surface:#f7f9fa; --fg:#0f1b24; --muted:#52626e; --line:#c9d2d8;
+  --accent:#0b6e4f; --accent-ink:#ffffff; --signal:#9a6412;
+  --font-display:"Space Grotesk",system-ui,sans-serif;
+  --font-body:"Inter",system-ui,sans-serif;
+  --font-mono:"JetBrains Mono",ui-monospace,Menlo,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#0b1512; --surface:#111e1a; --fg:#e4eee9; --muted:#93a89f; --line:#24362f;
+  --accent:#4fd39a; --accent-ink:#06130e; --signal:#e0a84a; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0b1512; --surface:#111e1a; --fg:#e4eee9; --muted:#93a89f; --line:#24362f;
+  --accent:#4fd39a; --accent-ink:#06130e; --signal:#e0a84a; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font-family:var(--font-body);font-size:16px;line-height:1.6;margin:0;
+  padding-block:32px 48px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:860px;margin:0 auto;display:flex;flex-direction:column;gap:56px}
+.mono{font-family:var(--font-mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+h1,h2,h3{font-family:var(--font-display);text-wrap:balance;margin:0;line-height:1.15}
+header{display:flex;flex-direction:column;gap:20px;padding-bottom:32px;border-bottom:2px solid var(--fg)}
+h1{font-size:clamp(2.3rem,8vw,4rem);font-weight:700;letter-spacing:-.02em}
+.role{font-size:1.15rem;max-width:58ch;margin:0}
+.meta{display:flex;flex-wrap:wrap;gap:8px}
+.chip{font-family:var(--font-mono);font-size:12px;border:1px solid var(--line);background:var(--surface);padding:4px 10px;border-radius:3px}
+.chip.on{border-color:var(--accent);color:var(--accent)}
+section{display:grid;grid-template-columns:150px minmax(0,1fr);gap:16px 32px}
+section>.mono{padding-top:6px}
+h2{font-size:1.6rem;font-weight:600;margin-bottom:16px}
+.body{min-width:0}
+.body p{margin:0 0 12px;max-width:65ch}
+.feature{background:var(--surface);border:1px solid var(--line);padding:24px;display:flex;flex-direction:column;gap:16px}
+.feature h3{font-size:1.35rem}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+.tbl{overflow-x:auto}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);font-size:.95rem}
+th{font-family:var(--font-mono);font-size:12px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+td.v{font-family:var(--font-mono);font-weight:500;color:var(--accent);white-space:nowrap}
+.projects{display:flex;flex-direction:column}
+.proj{padding:18px 0;border-bottom:1px solid var(--line);display:grid;gap:4px}
+.proj:first-child{padding-top:0}
+.proj h3{font-size:1.1rem;font-weight:600}
+.proj p{margin:0;color:var(--muted);max-width:65ch}
+.proj .mono{color:var(--signal)}
+.jobs{display:flex;flex-direction:column;gap:20px}
+.job{display:grid;gap:2px}
+.job h3{font-size:1.1rem;font-weight:600}
+.job p{margin:0;color:var(--muted);max-width:65ch}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+.skills h3{font-size:.8rem;font-family:var(--font-mono);font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
+.skills ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+.skills li{font-size:.9rem;border:1px solid var(--line);padding:3px 9px;border-radius:3px;background:var(--surface)}
+.contact{display:grid;gap:10px}
+.contact div{display:flex;flex-wrap:wrap;gap:4px 16px;align-items:baseline}
+.contact .mono{min-width:90px}
+.contact span.num{font-family:var(--font-mono);font-size:1.05rem;user-select:all}
+a{color:var(--accent);text-underline-offset:3px}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;padding-top:20px;border-top:1px solid var(--line)}
+@media (max-width:680px){section{grid-template-columns:minmax(0,1fr);gap:4px}section>.mono{padding-top:0}.wrap{gap:44px}}
+</style>
+
+<div class="wrap">
+  <header>
+    <span class="mono">Folha de especificações · Rev. 2026</span>
+    <h1>Lúcio Correia Mbomba</h1>
+    <p class="role">Engenharia de Sistemas Eléctricos e Telecomunicações, ramo Electrónica e Telecomunicações. Instalo redes móveis em campo, construo sistemas de hardware e ensino robótica, da simulação em Proteus ao protótipo na bancada.</p>
+    <div class="meta">
+      <span class="chip">Angola</span>
+      <span class="chip">ISPPU</span>
+      <span class="chip on">Telecomunicações em campo</span>
+      <span class="chip on">Robótica e automação</span>
+      <span class="chip on">Sistemas embebidos</span>
+    </div>
+  </header>
+
+  <section>
+    <span class="mono">Destaque</span>
+    <div class="body">
+      <div class="feature">
+        <span class="mono">Trabalho de fim de curso</span>
+        <h3>Sistema de controlo de braço robótico de 6 graus de liberdade</h3>
+        <p style="margin:0;max-width:65ch">Controlo por gestos e cinemática inversa, aplicado à Fábrica de Colchão de Negage. O braço substitui o posicionamento manual por movimentos repetíveis e medidos.</p>
+        <div class="tbl">
+          <table>
+            <thead><tr><th>Parâmetro</th><th>Valor medido</th></tr></thead>
+            <tbody>
+              <tr><td>Erro médio de posicionamento</td><td class="v">≈ 1,39 mm</td></tr>
+              <tr><td>Tempo de resposta</td><td class="v">≈ 28,4 ms</td></tr>
+              <tr><td>Taxa de sucesso</td><td class="v">≈ 96,9 %</td></tr>
+              <tr><td>Redução de erros face à operação manual</td><td class="v">≈ 83 %</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="meta">
+          <span class="chip">Arduino UNO R3</span><span class="chip">Raspberry Pi 4</span><span class="chip">GY-91</span><span class="chip">KY-023</span><span class="chip">PCA9685</span><span class="chip">MG996R</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <span class="mono">Experiência</span>
+    <div class="body">
+      <h2>Onde trabalhei</h2>
+      <div class="jobs">
+        <div class="job"><h3>Estágio profissional de campo em redes móveis</h3><p>Trabalho directo com empresas do sector, em equipamentos Ericsson, Nokia e Huawei. Participei na instalação de RRU e antenas 3G/4G, instalei cabos de energia e fiz a troca de um gabinete num site 5G.</p></div>
+        <div class="job"><h3>Formador de robótica e programação</h3><p>Bilingual International School. Alunos dos 5 aos 12 anos, 3 dias por semana, com Scratch e aulas em inglês.</p></div>
+        <div class="job"><h3>Técnico de Electrónica e Telecomunicações</h3><p>Luzimuatel, 2 anos, em distribuição de serviços de Internet.</p></div>
+        <div class="job"><h3>Electrónica e venda de material electrónico</h3><p>LCMtec, 3 anos, incluindo o projecto Luva Inteligente e experiência comercial na venda de materiais electrónicos.</p></div>
+        <div class="job"><h3>Formador de mixagem e masterização de som</h3><p>Desde 2020.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <span class="mono">Projectos</span>
+    <div class="body">
+      <h2>Outras construções</h2>
+      <div class="projects">
+        <div class="proj"><span class="mono">LCMtec · 2025</span><h3>Luva Inteligente</h3><p>Identifica objectos por áudio, para apoiar pessoas com deficiência visual. Arduino Uno, leitor RFID RC522, DFPlayer Mini, altifalante e cartão microSD.</p></div>
+        <div class="proj"><span class="mono">Segurança</span><h3>Sistema anti-furto com biometria</h3><p>Arduino com sensor de impressão digital AS608, sensor PIR, ecrã LCD e buzzer. Resolvi o excesso de RAM com a macro F().</p></div>
+        <div class="proj"><span class="mono">Medição</span><h3>Detector de metais por indução de pulso</h3><p>Montado com NE555, TL072 e IRFZ44N, adaptado aos componentes disponíveis em Uíge.</p></div>
+        <div class="proj"><span class="mono">Instalação interactiva</span><h3>PREMIO</h3><p>Raspberry Pi 4 com máquina de estados, sensores IR, servos, relés e vídeo via cvlc em Wayland.</p></div>
+        <div class="proj"><span class="mono">Robótica</span><h3>Robô seguidor de linha</h3><p>Projecto de robótica móvel autónoma.</p></div>
+        <div class="proj"><span class="mono">Simulação</span><h3>Amplificador de áudio de 30 W</h3><p>Apoio a um trabalho de fim de curso: simulação em Proteus ISIS de amplificador de potência, pré-amplificador com controlo de tons e fonte regulada de +40 V.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <span class="mono">Competências</span>
+    <div class="body">
+      <h2>Ferramentas e áreas</h2>
+      <div class="skills">
+        <div><h3>Hardware</h3><ul><li>Arduino</li><li>Raspberry Pi</li><li>ESP32</li><li>PCA9685</li><li>HC-05</li><li>Servomotores</li></ul></div>
+        <div><h3>Simulação e bancada</h3><ul><li>Proteus ISIS</li><li>Multisim</li><li>CircuitDesign</li><li>Multímetro</li></ul></div>
+        <div><h3>Telecomunicações</h3><ul><li>RRU e antenas 3G/4G</li><li>Sites 5G</li><li>Ericsson</li><li>Nokia</li><li>Huawei</li></ul></div>
+        <div><h3>Outras áreas</h3><ul><li>Cinemática inversa</li><li>Ensino de robótica</li><li>Word, Excel e PowerPoint</li><li>Marketing digital</li><li>Vendas online</li><li>Importação</li></ul></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <span class="mono">Formação</span>
+    <div class="body">
+      <h2>Estudos</h2>
+      <div class="jobs">
+        <div class="job"><h3>Engenharia de Sistemas Eléctricos e Telecomunicações</h3><p>Instituto Superior Politécnico Privado do Uíge (ISPPU), ramo Electrónica e Telecomunicações.</p></div>
+        <div class="job"><h3>Hacker e Cibersegurança</h3><p>Em curso. Tópicos recentes: OWASP Top 10, falhas de upload de ficheiros, SQL injection e CSRF.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <span class="mono">Contacto</span>
+    <div class="body">
+      <h2>Fale comigo</h2>
+      <div class="contact">
+        <div><span class="mono">Chamadas</span><span class="num">938 933 801</span></div>
+        <div><span class="mono">WhatsApp</span><span class="num">932 531 547</span></div>
+        <div><span class="mono">GitHub</span><a href="https://github.com/luciocorreia">luciocorreia</a></div>
+      </div>
+      <p style="margin-top:16px;color:var(--muted)">Disponível para turnos, noites e fins de semana.</p>
+    </div>
+  </section>
+
+  <footer>
+    <span class="mono">Lúcio Correia Mbomba</span>
+    <span class="mono">Angola</span>
+  </footer>
+</div>
