@@ -1,76 +1,16 @@
 <!doctype html>
-<html lang="pt">
+<html lang="pt-PT">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="referrer" content="strict-origin-when-cross-origin">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'none'; style-src 'unsafe-inline'; img-src 'self'; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="Portfólio de Lúcio Correia Mbomba, engenheiro eletrónico e de telecomunicações em Luanda, Angola.">
 <title>Portfólio Lúcio Correia Mbomba</title>
-<meta name="claude:search" content="Portfólio pessoal de Lúcio Correia Mbomba, engenheiro eletrónico e de telecomunicações em Luanda, Angola. Mostra projetos de robótica, Arduino, ESP32 e Raspberry Pi, experiência em telecomunicações, vendas e ensino, formação e contactos. Layout em estilo de folha de especificações (datasheet), em português. Também conhecido como site pessoal ou currículo online.">
-<meta name="claude:viewport-fit-sides" content="cover">
-<style>
-/* Layout: folha de especificações (datasheet). Coluna única, secções com etiqueta lateral em mono, tabela de características para os resultados do TFC. */
-:root{
-  --bg:#edf0f2; --surface:#f7f9fa; --fg:#0f1b24; --muted:#52626e; --line:#c9d2d8;
-  --accent:#0b6e4f; --accent-ink:#ffffff; --signal:#9a6412;
-  --font-display:system-ui,sans-serif;
-  --font-body:system-ui,sans-serif;
-  --font-mono:ui-monospace,Menlo,monospace;
-}
-@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
-  --bg:#0b1512; --surface:#111e1a; --fg:#e4eee9; --muted:#93a89f; --line:#24362f;
-  --accent:#4fd39a; --accent-ink:#06130e; --signal:#e0a84a; color-scheme:dark}}
-:root[data-theme="dark"]{
-  --bg:#0b1512; --surface:#111e1a; --fg:#e4eee9; --muted:#93a89f; --line:#24362f;
-  --accent:#4fd39a; --accent-ink:#06130e; --signal:#e0a84a; color-scheme:dark}
-*{box-sizing:border-box}
-body{background:var(--bg);color:var(--fg);font-family:var(--font-body);font-size:16px;line-height:1.6;margin:0;
-  padding-block:32px 48px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
-.wrap{max-width:860px;margin:0 auto;display:flex;flex-direction:column;gap:56px}
-.mono{font-family:var(--font-mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
-h1,h2,h3{font-family:var(--font-display);text-wrap:balance;margin:0;line-height:1.15}
-header{display:flex;flex-direction:column;gap:20px;padding-bottom:32px;border-bottom:2px solid var(--fg)}
-h1{font-size:clamp(2.3rem,8vw,4rem);font-weight:700;letter-spacing:-.02em}
-.role{font-size:1.15rem;max-width:60ch;margin:0}
-.meta{display:flex;flex-wrap:wrap;gap:8px}
-.chip{font-family:var(--font-mono);font-size:12px;border:1px solid var(--line);background:var(--surface);padding:4px 10px;border-radius:3px}
-.chip.on{border-color:var(--accent);color:var(--accent)}
-section{display:grid;grid-template-columns:150px minmax(0,1fr);gap:16px 32px}
-section>.mono{padding-top:6px}
-h2{font-size:1.6rem;font-weight:600;margin-bottom:16px}
-.body{min-width:0}
-.body p{margin:0 0 12px;max-width:65ch}
-.feature{background:var(--surface);border:1px solid var(--line);padding:24px;display:flex;flex-direction:column;gap:16px}
-.feature h3{font-size:1.35rem}
-table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
-.tbl{overflow-x:auto}
-th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);font-size:.95rem}
-th{font-family:var(--font-mono);font-size:12px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
-td.v{font-family:var(--font-mono);font-weight:500;color:var(--accent);white-space:nowrap}
-.projects{display:flex;flex-direction:column}
-.proj{padding:18px 0;border-bottom:1px solid var(--line);display:grid;gap:4px}
-.proj:first-child{padding-top:0}
-.proj h3{font-size:1.1rem;font-weight:600}
-.proj p{margin:0;color:var(--muted);max-width:65ch}
-.proj .mono{color:var(--signal)}
-.jobs{display:flex;flex-direction:column;gap:20px}
-.job{display:grid;gap:2px}
-.job h3{font-size:1.1rem;font-weight:600}
-.job p{margin:0;color:var(--muted);max-width:65ch}
-.job .mono{color:var(--signal)}
-.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
-.skills h3{font-size:.8rem;font-family:var(--font-mono);font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
-.skills ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
-.skills li{font-size:.9rem;border:1px solid var(--line);padding:3px 9px;border-radius:3px;background:var(--surface)}
-.contact{display:grid;gap:10px}
-.contact div{display:flex;flex-wrap:wrap;gap:4px 16px;align-items:baseline}
-.contact .mono{min-width:100px}
-.contact span.num{font-family:var(--font-mono);font-size:1rem;user-select:all;overflow-wrap:anywhere}
-a{color:var(--accent);text-underline-offset:3px;overflow-wrap:anywhere}
-a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
-footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;padding-top:20px;border-top:1px solid var(--line)}
-@media (max-width:680px){section{grid-template-columns:minmax(0,1fr);gap:4px}section>.mono{padding-top:0}.wrap{gap:44px}}
-</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+<script src="contact.js" defer></script>
 </head>
 <body>
 <div class="wrap">
@@ -93,7 +33,7 @@ footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;paddin
       <div class="feature">
         <span class="mono">Trabalho de fim de curso</span>
         <h3>Braço robótico 6DOF operado por gestos para operações industriais</h3>
-        <p style="margin:0;max-width:65ch">Controlo por gestos e cinemática inversa, aplicado à Fábrica de Colchão de Negage. O braço substitui o posicionamento manual por movimentos repetíveis e medidos.</p>
+        <p class="lead">Controlo por gestos e cinemática inversa, aplicado à Fábrica de Colchão de Negage. O braço substitui o posicionamento manual por movimentos repetíveis e medidos.</p>
         <div class="tbl">
           <table>
             <thead><tr><th>Parâmetro</th><th>Valor medido</th></tr></thead>
@@ -184,7 +124,7 @@ footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;paddin
         <div class="job"><span class="mono">2024</span><h3>1.º Fórum de Governança da Internet no Uíge</h3><p>Participação como convidado.</p></div>
         <div class="job"><span class="mono">2021</span><h3>Investigação</h3><p>Impacto das Tecnologias no Instituto Superior Politécnico Privado do Uíge em Condições de Pandemia.</p></div>
       </div>
-      <p style="margin-top:20px;color:var(--muted)">Idiomas: português (fluente), inglês (bom), kimbundu (bom).</p>
+      <p class="note">Idiomas: português (fluente), inglês (bom), kimbundu (bom).</p>
     </div>
   </section>
 
@@ -193,11 +133,11 @@ footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;paddin
     <div class="body">
       <h2>Fale comigo</h2>
       <div class="contact">
-        <div><span class="mono">Telefone</span><span class="num">+244 938 933 801</span></div>
-        <div><span class="mono">WhatsApp</span><span class="num">+244 932 531 547</span></div>
-        <div><span class="mono">E-mail</span><span class="num">luciocorreia.mb@gmail.com</span></div>
-        <div><span class="mono">LinkedIn</span><a href="https://www.linkedin.com/in/lucio-correia-mbomba">linkedin.com/in/lucio-correia-mbomba</a></div>
-        <div><span class="mono">GitHub</span><a href="https://github.com/luciocorreia">github.com/luciocorreia</a></div>
+        <div><span class="mono">Telefone</span><span class="num" data-k="tel" data-c="KzI0NCA5MzggOTMzIDgwMQ==">Ative o JavaScript para ver</span></div>
+        <div><span class="mono">WhatsApp</span><span class="num" data-k="wa" data-c="KzI0NCA5MzIgNTMxIDU0Nw==">Ative o JavaScript para ver</span></div>
+        <div><span class="mono">E-mail</span><span class="num" data-k="mail" data-c="bHVjaW9jb3JyZWlhLm1iQGdtYWlsLmNvbQ==">Ative o JavaScript para ver</span></div>
+        <div><span class="mono">LinkedIn</span><a href="https://www.linkedin.com/in/lucio-correia-mbomba" target="_blank" rel="noopener noreferrer">linkedin.com/in/lucio-correia-mbomba</a></div>
+        <div><span class="mono">GitHub</span><a href="https://github.com/luciocorreia" target="_blank" rel="noopener noreferrer">github.com/luciocorreia</a></div>
       </div>
     </div>
   </section>
