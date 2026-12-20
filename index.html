@@ -1,15 +1,21 @@
+<!doctype html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'none'; style-src 'unsafe-inline'; img-src 'self'; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
 <title>Portfólio Lúcio Correia Mbomba</title>
 <meta name="claude:search" content="Portfólio pessoal de Lúcio Correia Mbomba, engenheiro eletrónico e de telecomunicações em Luanda, Angola. Mostra projetos de robótica, Arduino, ESP32 e Raspberry Pi, experiência em telecomunicações, vendas e ensino, formação e contactos. Layout em estilo de folha de especificações (datasheet), em português. Também conhecido como site pessoal ou currículo online.">
 <meta name="claude:viewport-fit-sides" content="cover">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap">
 <style>
 /* Layout: folha de especificações (datasheet). Coluna única, secções com etiqueta lateral em mono, tabela de características para os resultados do TFC. */
 :root{
   --bg:#edf0f2; --surface:#f7f9fa; --fg:#0f1b24; --muted:#52626e; --line:#c9d2d8;
   --accent:#0b6e4f; --accent-ink:#ffffff; --signal:#9a6412;
-  --font-display:"Space Grotesk",system-ui,sans-serif;
-  --font-body:"Inter",system-ui,sans-serif;
-  --font-mono:"JetBrains Mono",ui-monospace,Menlo,monospace;
+  --font-display:system-ui,sans-serif;
+  --font-body:system-ui,sans-serif;
+  --font-mono:ui-monospace,Menlo,monospace;
 }
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
   --bg:#0b1512; --surface:#111e1a; --fg:#e4eee9; --muted:#93a89f; --line:#24362f;
@@ -65,7 +71,8 @@ a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;padding-top:20px;border-top:1px solid var(--line)}
 @media (max-width:680px){section{grid-template-columns:minmax(0,1fr);gap:4px}section>.mono{padding-top:0}.wrap{gap:44px}}
 </style>
-
+</head>
+<body>
 <div class="wrap">
   <header>
     <span class="mono">Folha de especificações · Rev. 2026</span>
@@ -200,3 +207,5 @@ footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;paddin
     <span class="mono">Cacuaco, Luanda · Angola</span>
   </footer>
 </div>
+</body>
+</html>
