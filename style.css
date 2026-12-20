@@ -2,9 +2,9 @@
 :root{
   --bg:#edf0f2; --surface:#f7f9fa; --fg:#0f1b24; --muted:#52626e; --line:#c9d2d8;
   --accent:#0b6e4f; --accent-ink:#ffffff; --signal:#9a6412;
-  --font-display:"Space Grotesk",system-ui,sans-serif;
-  --font-body:"Inter",system-ui,sans-serif;
-  --font-mono:"JetBrains Mono",ui-monospace,Menlo,monospace;
+  --font-display:system-ui,sans-serif;
+  --font-body:system-ui,sans-serif;
+  --font-mono:ui-monospace,Menlo,monospace;
 }
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
   --bg:#0b1512; --surface:#111e1a; --fg:#e4eee9; --muted:#93a89f; --line:#24362f;
@@ -61,6 +61,4 @@ footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;paddin
 @media (max-width:680px){section{grid-template-columns:minmax(0,1fr);gap:4px}section>.mono{padding-top:0}.wrap{gap:44px}}
 .lead{margin:0;max-width:65ch}
 .note{margin-top:20px;color:var(--muted)}
-[hidden]{display:none!important}
-.num a{color:var(--accent)}
 
